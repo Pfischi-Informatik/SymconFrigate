@@ -1,0 +1,10 @@
+{
+    "id": "{4225B130-66B3-472E-9916-015357A8FB77}",
+    "author": "Dominik Pfister",
+    "name": "Frigate Snapshot",
+    "url": "https://github.com/Pfischi-Informatik/SymconFrigate",
+    "compatibility": { "version": "7.1" },
+    "version": "1.0",
+    "build": 1,
+    "date": 0
+}

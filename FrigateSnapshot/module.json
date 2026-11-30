@@ -1,0 +1,12 @@
+{
+    "id": "{935EDD1A-5D5C-4D1D-87A2-21A2013401D4}",
+    "name": "Frigate Snapshot",
+    "type": 3,
+    "vendor": "Frigate",
+    "aliases": ["Frigate Foto", "Kamera Snapshot"],
+    "parentRequirements": [],
+    "childRequirements": [],
+    "implemented": [],
+    "prefix": "FSNAP",
+    "url": "https://github.com/Pfischi-Informatik/SymconFrigate"
+}

@@ -1,0 +1,15 @@
+{
+    "elements": [
+        { "type": "ValidationTextBox", "name": "Host", "caption": "Frigate-Adresse, z.B. http://frigate.local:5000" },
+        { "type": "ValidationTextBox", "name": "Camera", "caption": "Kameraname in Frigate, z.B. Tuer" },
+        { "type": "SelectVariable", "name": "Trigger", "caption": "Ausloeser (Boolean, bei true wird ein Foto gemacht)" }
+    ],
+    "actions": [
+        { "type": "Button", "caption": "Foto jetzt", "onClick": "FSNAP_Snapshot($id);" }
+    ],
+    "status": [
+        { "code": 102, "icon": "active", "caption": "Bereit" },
+        { "code": 104, "icon": "inactive", "caption": "Adresse oder Kamera fehlt" },
+        { "code": 201, "icon": "error", "caption": "Kein Bild von Frigate (Kameraname pruefen, Details im Debug)" }
+    ]
+}
